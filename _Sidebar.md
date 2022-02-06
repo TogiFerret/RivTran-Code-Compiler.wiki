@@ -1,4 +1,4 @@
 ## Syntax
-* [text](link)
+* [Syntax](Syntax)
 ## Functions
 * [text](link)

@@ -1,6 +1,6 @@
 # Documentation
 ## Home
-[Home](home)
+* [Home](home)
 ## Syntax
 * [Syntax](Syntax)
 ## Functions
